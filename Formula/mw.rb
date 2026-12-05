@@ -2,28 +2,28 @@
 class Mw < Formula
   desc "MediaWiki CLI for editors: log in, read and edit pages on any wiki"
   homepage "https://github.com/mwcli/mwcli"
-  version "0.6.3"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mwcli/mwcli/releases/download/v0.6.3/mw_0.6.3_darwin_arm64.tar.gz"
-      sha256 "465c845f1178d8bcd981d8f9af7bc56d532f8d6ab093d7805ed41c8ff436d810"
+      url "https://github.com/mwcli/mwcli/releases/download/v0.7.0/mw_0.7.0_darwin_arm64.tar.gz"
+      sha256 "7c94483d40e850fb089962c9e923db4b7a5a0bc7bf7ddedc76287921ea293e87"
     end
     on_intel do
-      url "https://github.com/mwcli/mwcli/releases/download/v0.6.3/mw_0.6.3_darwin_amd64.tar.gz"
-      sha256 "894ce43c63b01d78acbab3d109ee2bf6c8f28d540d6baff8c9adf32ca956d262"
+      url "https://github.com/mwcli/mwcli/releases/download/v0.7.0/mw_0.7.0_darwin_amd64.tar.gz"
+      sha256 "471e99713fa367f810d593bb20319aa5351cfdac045f8fa908649a25f3473668"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mwcli/mwcli/releases/download/v0.6.3/mw_0.6.3_linux_arm64.tar.gz"
-      sha256 "12b3f0b861e45796e96df19d333eb55214813258506f2c5c2cc92ac7d9f4f137"
+      url "https://github.com/mwcli/mwcli/releases/download/v0.7.0/mw_0.7.0_linux_arm64.tar.gz"
+      sha256 "9a02c99e800dcf6dc356e220c8e1fdb9e4ca8b3ea974909c289416d563108d9a"
     end
     on_intel do
-      url "https://github.com/mwcli/mwcli/releases/download/v0.6.3/mw_0.6.3_linux_amd64.tar.gz"
-      sha256 "696a61511c212c2cc59dee17c3cccccc1f85150f5b9e9a2baecc5143f950a790"
+      url "https://github.com/mwcli/mwcli/releases/download/v0.7.0/mw_0.7.0_linux_amd64.tar.gz"
+      sha256 "d6e95f76468d928bbc877557cf6f83f08382cd46159316e6db7bf49227cd98c3"
     end
   end
 
